@@ -1,0 +1,7 @@
+# Hierher gehören nur Beschreibung und Bilder. Installer kommen ins Release, Daten und Schlüssel nirgendwohin.
+*
+!.gitignore
+!README.md
+!DRITTANBIETER.txt
+!bilder/
+!bilder/*.png
