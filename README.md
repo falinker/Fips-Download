@@ -39,7 +39,9 @@ Merk dir dein Passwort gut. Ohne Passwort und ohne Notfallschlüssel kann nieman
 
 ## Aktualisieren
 
-Die neue Datei herunterladen und darüber installieren. Deine Daten bleiben erhalten. Sie liegen verschlüsselt im Ordner „Fips“ in deinem Benutzerordner.
+Ab Version 2.1.0 meldet Fips neue Versionen selbst. Ein Klick auf „Aktualisieren“ lädt sie, prüft ihre Echtheit und öffnet die Installation. Die Suche lässt sich im Admin-Bereich unter „Programm“ abschalten; Daten von dir schickt sie nicht mit.
+
+Hast du noch 2.0.4: einmal die neue Datei herunterladen und darüber installieren. Vorher nichts löschen. Deine Daten und deine Lizenz bleiben erhalten. Die Daten liegen verschlüsselt im Ordner „Fips“ in deinem Benutzerordner.
 
 ## Hinweise
 
