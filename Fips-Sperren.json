@@ -1,4 +1,4 @@
 {
-  "daten": "{\"nr\":1798288583554,\"sperren\":[]}",
-  "sig": "Smd+aE1Pjo1wokIeoJdH9Vxy/7HqWnRhXQZtJ+uhAIQwlavCFYvBs8wa9zmXzM7RroLvjb6shBnpcJvJwMeGBQ=="
+  "daten": "{\"nr\":1798482399321,\"sperren\":[],\"rechte\":[{\"g\":\"f9678fed80181acd20453b0601c22531d6f88530c1ec2ecb36f9076a33d2f454\",\"stand\":1798482398859,\"bis\":\"2099-12-31\",\"klasse\":\"developer\"}]}",
+  "sig": "MlMAg31zlo33xZzM8l3JRwbioLCpxDGi6B5LjTHcRn+ZsVjElsJnsjbZMuRgN6PMoX0W6EyaOm5MKROSTCjgDQ=="
 }
