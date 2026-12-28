@@ -1,4 +1,4 @@
 {
-  "daten": "{\"nr\":1798484354924,\"sperren\":[],\"rechte\":[{\"g\":\"f9678fed80181acd20453b0601c22531d6f88530c1ec2ecb36f9076a33d2f454\",\"stand\":1798482398859,\"bis\":\"2099-12-31\",\"klasse\":\"developer\"}],\"zusatz\":{\"salz\":\"f86ad267564e36579142b98ae422c481\",\"fuer\":[[\"55471e73b2b9c0ce4c2c8914a77de411b5b32710e39e49610782c606530d9b0a\",\"jnoeEoFqrcb7aPidTvi5cPO0loXF1WNY6uE+FA6HbSN5KWbIhAPUOXWbgp1KdmRDHBBl+qseHi0PsaqCBw5++Y48gx/1MEYv1IcZNQ==\"]]}}",
-  "sig": "bTsrvV7sEbnlT0AbP1kP/sCtqiwW3fp4r8YLduFmkz+tt72rhve9UF1VQ+Ob34w/Fkj0cacC7pKZ0zoTJXS7CQ=="
+  "daten": "{\"nr\":1798486685194,\"sperren\":[],\"rechte\":[{\"g\":\"f9678fed80181acd20453b0601c22531d6f88530c1ec2ecb36f9076a33d2f454\",\"stand\":1798482398859,\"bis\":\"2099-12-31\",\"klasse\":\"developer\"}],\"zusatz\":{\"salz\":\"92a96bac096594b2631a326aa5b75bbd\",\"fuer\":[[\"78f888b369b20d34f97a2133baf7d0414966786f8cba3da91477fc84673bc9df\",\"5tOH4Uk/FAR99Pc3ixqiokapnlKa81XLHOZE6CVd3z9f8fFWS7WfvD94ctwo+E4dVvVIsRuLaOooKpi0pEFp+aMpTQEgIt1dHgd3AYGMW6+vbMqn3dlqnGIsfAfDU/wFop5X/y+5Urqjr3nDz1rhZGtE+kjdMZtGQsEB\"]]}}",
+  "sig": "neY5qjKp6iQJbF4Tx/17pjGsqcB9TY778xt0xDkrasQvOUdKxH3mS4zYxSH2XUZ9YCn6hMy0SHM2c0jKcEIxCw=="
 }
