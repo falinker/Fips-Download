@@ -1,4 +1,4 @@
 {
-  "daten": "{\"nr\":1798482399321,\"sperren\":[],\"rechte\":[{\"g\":\"f9678fed80181acd20453b0601c22531d6f88530c1ec2ecb36f9076a33d2f454\",\"stand\":1798482398859,\"bis\":\"2099-12-31\",\"klasse\":\"developer\"}]}",
-  "sig": "MlMAg31zlo33xZzM8l3JRwbioLCpxDGi6B5LjTHcRn+ZsVjElsJnsjbZMuRgN6PMoX0W6EyaOm5MKROSTCjgDQ=="
+  "daten": "{\"nr\":1798484354924,\"sperren\":[],\"rechte\":[{\"g\":\"f9678fed80181acd20453b0601c22531d6f88530c1ec2ecb36f9076a33d2f454\",\"stand\":1798482398859,\"bis\":\"2099-12-31\",\"klasse\":\"developer\"}],\"zusatz\":{\"salz\":\"f86ad267564e36579142b98ae422c481\",\"fuer\":[[\"55471e73b2b9c0ce4c2c8914a77de411b5b32710e39e49610782c606530d9b0a\",\"jnoeEoFqrcb7aPidTvi5cPO0loXF1WNY6uE+FA6HbSN5KWbIhAPUOXWbgp1KdmRDHBBl+qseHi0PsaqCBw5++Y48gx/1MEYv1IcZNQ==\"]]}}",
+  "sig": "bTsrvV7sEbnlT0AbP1kP/sCtqiwW3fp4r8YLduFmkz+tt72rhve9UF1VQ+Ob34w/Fkj0cacC7pKZ0zoTJXS7CQ=="
 }
